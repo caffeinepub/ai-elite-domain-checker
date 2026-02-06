@@ -1,0 +1,12 @@
+{
+  "frontend/src/App.tsx": "Main application component that sets up ThemeProvider, renders Header, Footer, and DomainChecker page with toast notifications.",
+  "frontend/src/hooks/useQueries.ts": "Custom React Query hooks for all backend operations including domain verification, fetching domain records, verification history, and performing daily monitoring with proper cache invalidation.",
+  "frontend/src/components/Header.tsx": "Application header with branding, logo, title, and theme toggle button for light/dark mode switching.",
+  "frontend/src/components/Footer.tsx": "Footer component displaying copyright notice and attribution to caffeine.ai with a heart icon.",
+  "frontend/src/pages/DomainChecker.tsx": "Main page component with tabbed interface for domain verification, dashboard view, and history, including hero section with gradient background.",
+  "frontend/src/components/DomainVerificationForm.tsx": "Form component for entering and verifying domain names with real-time validation and result display.",
+  "frontend/src/components/DomainVerificationResult.tsx": "Displays detailed verification results including domain status, DNS records (A, CNAME, MX), and hosting provider information with visual indicators.",
+  "frontend/src/components/DomainDashboard.tsx": "Dashboard view showing statistics overview (total domains, active domains, success rate) and list of all monitored domains with refresh functionality.",
+  "frontend/src/components/DomainHistory.tsx": "Collapsible history view displaying complete verification history for each domain with timestamps and status indicators.",
+  "frontend/src/index.css": "Global styles with OKLCH color system featuring blue/purple theme for both light and dark modes with proper semantic color tokens."
+}
